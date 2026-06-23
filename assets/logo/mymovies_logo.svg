@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="500" height="500">
+  <defs>
+    <clipPath id="bgClip">
+      <rect x="10" y="10" width="480" height="480" rx="80" ry="80"/>
+    </clipPath>
+    <clipPath id="stripeClip">
+      <rect x="108" y="148" width="260" height="34"/>
+    </clipPath>
+  </defs>
+
+  <!-- App icon background -->
+  <rect x="10" y="10" width="480" height="480" rx="80" ry="80" fill="#121212"/>
+
+  <g clip-path="url(#bgClip)">
+    <!-- Clapperboard top bar -->
+    <rect x="108" y="148" width="260" height="34" fill="#262626"/>
+    <g clip-path="url(#stripeClip)">
+      <g fill="#e30613">
+        <polygon points="108,182 128,182 148,148 128,148"/>
+        <polygon points="168,182 188,182 208,148 188,148"/>
+        <polygon points="228,182 248,182 268,148 248,148"/>
+        <polygon points="288,182 308,182 328,148 308,148"/>
+        <polygon points="348,182 368,182 388,148 368,148"/>
+      </g>
+    </g>
+
+    <!-- Screen body -->
+    <rect x="108" y="182" width="260" height="140" fill="#262626"/>
+
+    <!-- Sprocket dots left -->
+    <circle cx="130" cy="212" r="6" fill="#e30613"/>
+    <circle cx="130" cy="252" r="6" fill="#e30613"/>
+    <circle cx="130" cy="292" r="6" fill="#e30613"/>
+
+    <!-- Sprocket dots right -->
+    <circle cx="346" cy="212" r="6" fill="#e30613"/>
+    <circle cx="346" cy="252" r="6" fill="#e30613"/>
+    <circle cx="346" cy="292" r="6" fill="#e30613"/>
+
+    <!-- Play triangle -->
+    <polygon points="210,222 210,282 270,252" fill="#e30613"/>
+
+    <!-- Wordmark -->
+    <text x="250" y="380" text-anchor="middle"
+          font-family="Arial, Helvetica, sans-serif" font-weight="800"
+          font-size="56" fill="#e30613">MyMovies</text>
+  </g>
+</svg>

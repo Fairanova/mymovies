@@ -1,0 +1,50 @@
+name: mymovies
+description: MyMovies - Aplikasi daftar film menggunakan TMDb API
+
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.0
+  shared_preferences: ^2.2.2
+  cached_network_image: ^3.3.1
+  provider: ^6.1.2
+  flutter_rating_bar: ^4.0.1
+  shimmer: ^3.0.0
+  url_launcher: ^6.2.5
+  image_picker: ^1.1.2
+  flutter_native_splash: ^2.4.7
+  flutter_dotenv: ^6.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+  assets:
+    - .env
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/logo/mymovies_icon_1024.png"
+  min_sdk_android: 21
+  remove_alpha_ios: true
+
+flutter_native_splash:
+  color: "#1A0908"
+  image: assets/logo/mymovies_icon_1024.png
+  android_12:
+    color: "#1A0908"
+    image: assets/logo/mymovies_icon_1024.png
+  android: true
+  ios: true
+  fullscreen: true
